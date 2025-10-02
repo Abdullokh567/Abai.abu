@@ -1,0 +1,2 @@
+# Abai.abu
+Cara soz
